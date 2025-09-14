@@ -1,3 +1,5 @@
+import sys 
+sys.dont_write_bytecode = True
 import gradio as gr
 from rag import get_rag_response
 
