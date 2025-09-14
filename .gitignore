@@ -1,2 +1,4 @@
 .env
 source_docs/.DS_Store
+
+docs.jsonl
