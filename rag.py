@@ -3,6 +3,11 @@ import google.generativeai as genai
 from qdrant_client import QdrantClient
 from sentence_transformers import SentenceTransformer
 from dotenv import load_dotenv
+import sys 
+
+sys.dont_write_bytecode = True      # IDEs will sometimes convert python into byte code which can 
+                                    # cause old code to be used when you want your changes to show.
+                                    # This setting should prevent that.
 
 load_dotenv()
 
