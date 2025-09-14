@@ -44,8 +44,8 @@ This project needs API keys to connect to Google's Gemini and the Qdrant databas
     2. Click Create API key and copy your new key.
 3. Get your Qdrant Credentials:
     1. Create a free account at https://qdrant.tech/
-    2. Create a new, free-tier cluster.
-    3. Your dashboard will provide a cluster URL and an API Key.
+    2. Create a new, free-tier cluster.  
+    3. Your dashboard will provide a cluster URL and an API Key.  You will find your cluster URL on the Dashboard under "Clusters."   You will only be able to copy the API while an API dialog is open.  After you close it, the API will be hidden.
 4. Populate your .env file: Open the .env file and add your credentials like this:
 
 ```
