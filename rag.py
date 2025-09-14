@@ -54,7 +54,7 @@ def get_rag_response(user_query: str, score_threshold: float = 0.2) -> str:
             print(f"Text: {result.payload['text'][:200]}\n")  # show snippet
             context += result.payload['text'] + "\n\n"
         else:
-            print("skipped coz below threshold")
+            print("skipped result because its score is below threshold: " + str(score_threshold))
 
     if not context.strip():
         return "No documents matched the threshold."
